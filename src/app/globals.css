@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white !important; }
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}

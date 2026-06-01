@@ -1,0 +1,867 @@
+⨯ ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m415 |[0m     </div>
+  [90m416 |[0m   )
+[31m[1m>[0m [90m417 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m418 |[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+⨯ ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m415 |[0m     </div>
+  [90m416 |[0m   )
+[31m[1m>[0m [90m417 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m418 |[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+⨯ ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m415 |[0m     </div>
+  [90m416 |[0m   )
+[31m[1m>[0m [90m417 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m418 |[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+⨯ ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  [90m415 |[0m     </div>
+  [90m416 |[0m   )
+[31m[1m>[0m [90m417 |[0m }
+  [90m    |[0m [31m[1m^[0m
+  [90m418 |[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+[browser] Uncaught Error: ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/relatorio/[id]/page.tsx:417:1)
+    at <unknown> (Error: (./src/app/relatorio/[id]/page.tsx:417:1)
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:417:1
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+  415 |     </div>
+  416 |   )
+> 417 | }
+      | ^
+  418 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ⨯ unhandledRejection: Error: Attempting to parse an unsupported color function "lab"
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+⨯ ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  [90m142 |[0m       [36mif[0m (!previewRef.current) [36mreturn[0m alert([32m'Gere a prévia primeiro'[0m)
+  [90m143 |[0m       [36mconst[0m imgData = [36mawait[0m domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+[31m[1m>[0m [90m144 |[0m       [36mconst[0m imgData = canvas.toDataURL([32m'image/png'[0m)
+  [90m    |[0m             [31m[1m^^^^^^^[0m
+  [90m145 |[0m       [36mconst[0m pdf = [36mnew[0m jsPDF([32m'p'[0m, [32m'mm'[0m, [32m'a4'[0m)
+  [90m146 |[0m       [36mconst[0m pdfWidth = pdf.internal.pageSize.getWidth()
+  [90m147 |[0m       [36mconst[0m pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+⨯ ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  [90m142 |[0m       [36mif[0m (!previewRef.current) [36mreturn[0m alert([32m'Gere a prévia primeiro'[0m)
+  [90m143 |[0m       [36mconst[0m imgData = [36mawait[0m domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+[31m[1m>[0m [90m144 |[0m       [36mconst[0m imgData = canvas.toDataURL([32m'image/png'[0m)
+  [90m    |[0m             [31m[1m^^^^^^^[0m
+  [90m145 |[0m       [36mconst[0m pdf = [36mnew[0m jsPDF([32m'p'[0m, [32m'mm'[0m, [32m'a4'[0m)
+  [90m146 |[0m       [36mconst[0m pdfWidth = pdf.internal.pageSize.getWidth()
+  [90m147 |[0m       [36mconst[0m pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+⨯ ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  [90m142 |[0m       [36mif[0m (!previewRef.current) [36mreturn[0m alert([32m'Gere a prévia primeiro'[0m)
+  [90m143 |[0m       [36mconst[0m imgData = [36mawait[0m domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+[31m[1m>[0m [90m144 |[0m       [36mconst[0m imgData = canvas.toDataURL([32m'image/png'[0m)
+  [90m    |[0m             [31m[1m^^^^^^^[0m
+  [90m145 |[0m       [36mconst[0m pdf = [36mnew[0m jsPDF([32m'p'[0m, [32m'mm'[0m, [32m'a4'[0m)
+  [90m146 |[0m       [36mconst[0m pdfWidth = pdf.internal.pageSize.getWidth()
+  [90m147 |[0m       [36mconst[0m pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+⨯ ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  [90m142 |[0m       [36mif[0m (!previewRef.current) [36mreturn[0m alert([32m'Gere a prévia primeiro'[0m)
+  [90m143 |[0m       [36mconst[0m imgData = [36mawait[0m domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+[31m[1m>[0m [90m144 |[0m       [36mconst[0m imgData = canvas.toDataURL([32m'image/png'[0m)
+  [90m    |[0m             [31m[1m^^^^^^^[0m
+  [90m145 |[0m       [36mconst[0m pdf = [36mnew[0m jsPDF([32m'p'[0m, [32m'mm'[0m, [32m'a4'[0m)
+  [90m146 |[0m       [36mconst[0m pdfWidth = pdf.internal.pageSize.getWidth()
+  [90m147 |[0m       [36mconst[0m pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+⨯ ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  [90m142 |[0m       [36mif[0m (!previewRef.current) [36mreturn[0m alert([32m'Gere a prévia primeiro'[0m)
+  [90m143 |[0m       [36mconst[0m imgData = [36mawait[0m domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+[31m[1m>[0m [90m144 |[0m       [36mconst[0m imgData = canvas.toDataURL([32m'image/png'[0m)
+  [90m    |[0m             [31m[1m^^^^^^^[0m
+  [90m145 |[0m       [36mconst[0m pdf = [36mnew[0m jsPDF([32m'p'[0m, [32m'mm'[0m, [32m'a4'[0m)
+  [90m146 |[0m       [36mconst[0m pdfWidth = pdf.internal.pageSize.getWidth()
+  [90m147 |[0m       [36mconst[0m pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] Uncaught Error: ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/relatorio/[id]/page.tsx:144:13)
+    at <unknown> (Error: (./src/app/relatorio/[id]/page.tsx:144:13)
+⨯ ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  [90m142 |[0m       [36mif[0m (!previewRef.current) [36mreturn[0m alert([32m'Gere a prévia primeiro'[0m)
+  [90m143 |[0m       [36mconst[0m imgData = [36mawait[0m domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+[31m[1m>[0m [90m144 |[0m       [36mconst[0m imgData = canvas.toDataURL([32m'image/png'[0m)
+  [90m    |[0m             [31m[1m^^^^^^^[0m
+  [90m145 |[0m       [36mconst[0m pdf = [36mnew[0m jsPDF([32m'p'[0m, [32m'mm'[0m, [32m'a4'[0m)
+  [90m146 |[0m       [36mconst[0m pdfWidth = pdf.internal.pageSize.getWidth()
+  [90m147 |[0m       [36mconst[0m pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+⨯ ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  [90m142 |[0m       [36mif[0m (!previewRef.current) [36mreturn[0m alert([32m'Gere a prévia primeiro'[0m)
+  [90m143 |[0m       [36mconst[0m imgData = [36mawait[0m domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+[31m[1m>[0m [90m144 |[0m       [36mconst[0m imgData = canvas.toDataURL([32m'image/png'[0m)
+  [90m    |[0m             [31m[1m^^^^^^^[0m
+  [90m145 |[0m       [36mconst[0m pdf = [36mnew[0m jsPDF([32m'p'[0m, [32m'mm'[0m, [32m'a4'[0m)
+  [90m146 |[0m       [36mconst[0m pdfWidth = pdf.internal.pageSize.getWidth()
+  [90m147 |[0m       [36mconst[0m pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+[browser] Uncaught Error: ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/relatorio/[id]/page.tsx:144:13)
+    at <unknown> (Error: (./src/app/relatorio/[id]/page.tsx:144:13)
+[browser] Uncaught Error: ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/relatorio/[id]/page.tsx:144:13)
+    at <unknown> (Error: (./src/app/relatorio/[id]/page.tsx:144:13)
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] Uncaught Error: ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/relatorio/[id]/page.tsx:144:13)
+    at <unknown> (Error: (./src/app/relatorio/[id]/page.tsx:144:13)
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] ./src/app/relatorio/[id]/page.tsx:144:13
+the name `imgData` is defined multiple times
+  142 |       if (!previewRef.current) return alert('Gere a prévia primeiro')
+  143 |       const imgData = await domtoimage.toPng(previewRef.current, { width: previewRef.curr...
+> 144 |       const imgData = canvas.toDataURL('image/png')
+      |             ^^^^^^^
+  145 |       const pdf = new jsPDF('p', 'mm', 'a4')
+  146 |       const pdfWidth = pdf.internal.pageSize.getWidth()
+  147 |       const pdfHeight = (canvas.height * pdfWidth) / canvas.width
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/relatorio/[id]/page.tsx [Client Component Browser]
+    ./src/app/relatorio/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/relatorio/[id]/page.tsx [Client Component SSR]
+    ./src/app/relatorio/[id]/page.tsx [Server Component] 
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:177:11)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:218:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:263:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:263:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:263:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:288:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:288:13)
+[browser] Unable to look up font label for font 'Helvetica', 'Roman'. Refer to getFontList() for available fonts. (src/app/relatorio/[id]/page.tsx:288:13)
