@@ -6,10 +6,21 @@ import { useAuth } from '@/contexts/AuthContext'
 import AuthenticatedLayout from '@/components/AuthenticatedLayout'
 import Sidebar from '@/components/Sidebar'
 import { listarRelatorios, criarRelatorio, excluirRelatorio, getConfiguracoes } from '@/lib/db'
-import type { Relatorio } from '@/lib/types'
-import { FiPlus, FiTrash2, FiCopy, FiFileText, FiClock, FiCheckCircle, FiDollarSign } from 'react-icons/fi'
+import type { Relatorio, Empresa } from '@/lib/types'
+import { EMPRESAS, NOME_EMPRESA } from '@/lib/types'
+import { obterDadosEmpresa } from '@/lib/defaults'
+import { FiPlus, FiTrash2, FiCopy, FiFileText, FiClock, FiCheckCircle, FiDollarSign, FiBriefcase } from 'react-icons/fi'
 
 const meses = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
+
+function horasToDecimal(h: string): number {
+  if (!h) return 0
+  if (h.includes(':')) {
+    const [hh, mm] = h.split(':').map(Number)
+    return (hh || 0) + (mm || 0) / 60
+  }
+  return Number(h) || 0
+}
 
 export default function DashboardPage() {
   const { user } = useAuth()
@@ -17,18 +28,25 @@ export default function DashboardPage() {
   const [relatorios, setRelatorios] = useState<Relatorio[]>([])
   const [loading, setLoading] = useState(true)
   const [criando, setCriando] = useState(false)
+  const [empresaFiltro, setEmpresaFiltro] = useState<Empresa | null>(null)
+
+  const relatoriosFiltrados = useMemo(() => {
+    if (!empresaFiltro) return relatorios
+    return relatorios.filter((r) => r.empresa === empresaFiltro)
+  }, [relatorios, empresaFiltro])
 
   const stats = useMemo(() => {
-    const total = relatorios.length
-    const finalizados = relatorios.filter((r) => r.status === 'Finalizado').length
+    const lista = relatoriosFiltrados
+    const total = lista.length
+    const finalizados = lista.filter((r) => r.status === 'Finalizado').length
     const emAndamento = total - finalizados
-    const totalHoras = relatorios.reduce((s, r) => s + r.atividades.reduce((a, b) => a + b.horas, 0), 0)
-    const totalValor = relatorios.reduce((s, r) => {
-      const horas = r.atividades.reduce((a, b) => a + b.horas, 0)
+    const totalHoras = lista.reduce((s, r) => s + r.atividades.reduce((a, b) => a + horasToDecimal(b.horas), 0), 0)
+    const totalValor = lista.reduce((s, r) => {
+      const horas = r.atividades.reduce((a, b) => a + horasToDecimal(b.horas), 0)
       return s + horas * r.valorPorHora
     }, 0)
     return { total, finalizados, emAndamento, totalHoras, totalValor }
-  }, [relatorios])
+  }, [relatoriosFiltrados])
 
   async function carregar() {
     if (!user) return
@@ -39,19 +57,21 @@ export default function DashboardPage() {
 
   useEffect(() => { carregar() }, [user])
 
-  async function handleNovo() {
+  async function handleNovo(empresa: Empresa) {
     if (!user) return
     setCriando(true)
     try {
       const config = await getConfiguracoes(user.localId)
+      const dados = obterDadosEmpresa(config, empresa)
       const now = new Date()
       const id = await criarRelatorio(user.localId, {
-        responsavel: config?.responsavelPadrao || '',
-        cnpj: config?.cnpjPadrao || '',
+        empresa,
+        responsavel: dados.responsavelPadrao || config?.responsavelPadrao || '',
+        cnpj: dados.cnpjPadrao || config?.cnpjPadrao || '',
         mes: now.getMonth() + 1,
         ano: now.getFullYear(),
-        valorPorHora: config?.valorHoraPadrao || 0,
-        numeroEmpenho: '',
+        valorPorHora: dados.valorHoraPadrao || config?.valorHoraPadrao || 0,
+        numeroEmpenho: dados.numeroEmpenhoPadrao || '',
       })
       router.push(`/relatorio/${id}`)
     } finally {
@@ -76,13 +96,18 @@ export default function DashboardPage() {
                 <h1 className="text-3xl font-bold text-gray-800">Relatórios</h1>
                 <p className="mt-1 text-sm text-gray-500">Gerencie seus relatórios mensais de atividades</p>
               </div>
-              <button
-                onClick={handleNovo}
-                disabled={criando}
-                className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-200 transition-all hover:scale-105 hover:shadow-xl disabled:opacity-50"
-              >
-                <FiPlus size={18} /> Novo Relatório
-              </button>
+              <div className="flex gap-2">
+                {EMPRESAS.map((emp) => (
+                  <button
+                    key={emp}
+                    onClick={() => handleNovo(emp)}
+                    disabled={criando}
+                    className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-200 transition-all hover:scale-105 hover:shadow-xl disabled:opacity-50"
+                  >
+                    <FiPlus size={18} /> {NOME_EMPRESA[emp]}
+                  </button>
+                ))}
+              </div>
             </div>
 
             <div className="mb-8 grid gap-4 sm:grid-cols-4">
@@ -124,25 +149,55 @@ export default function DashboardPage() {
               </div>
             </div>
 
+            <div className="mb-6 flex gap-2">
+              <button
+                onClick={() => setEmpresaFiltro(null)}
+                className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all ${
+                  !empresaFiltro
+                    ? 'bg-blue-600 text-white shadow-md'
+                    : 'bg-white text-gray-600 hover:bg-gray-100'
+                }`}
+              >
+                <FiBriefcase size={15} /> Todas
+              </button>
+              {EMPRESAS.map((emp) => (
+                <button
+                  key={emp}
+                  onClick={() => setEmpresaFiltro(emp)}
+                  className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all ${
+                    empresaFiltro === emp
+                      ? 'bg-blue-600 text-white shadow-md'
+                      : 'bg-white text-gray-600 hover:bg-gray-100'
+                  }`}
+                >
+                  <FiBriefcase size={15} /> {NOME_EMPRESA[emp]}
+                </button>
+              ))}
+            </div>
+
             {loading ? (
               <div className="flex justify-center py-20">
                 <div className="h-10 w-10 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
               </div>
-            ) : relatorios.length === 0 ? (
+            ) : relatoriosFiltrados.length === 0 ? (
               <div className="rounded-2xl bg-white p-16 text-center shadow-sm">
                 <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-blue-100">
                   <FiFileText className="text-3xl text-blue-500" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-700">Nenhum relatório ainda</h3>
                 <p className="mt-2 text-sm text-gray-400">Crie seu primeiro relatório mensal</p>
-                <button onClick={handleNovo} disabled={criando} className="mt-6 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg hover:bg-blue-700">
-                  <FiPlus /> Criar Relatório
-                </button>
+                <div className="mt-6 flex gap-3">
+                  {EMPRESAS.map((emp) => (
+                    <button key={emp} onClick={() => handleNovo(emp)} disabled={criando} className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg hover:bg-blue-700">
+                      <FiPlus /> {NOME_EMPRESA[emp]}
+                    </button>
+                  ))}
+                </div>
               </div>
             ) : (
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {relatorios.map((rel) => {
-                  const totalHoras = rel.atividades.reduce((s, a) => s + a.horas, 0)
+                {relatoriosFiltrados.map((rel) => {
+                  const totalHoras = rel.atividades.reduce((s, a) => s + horasToDecimal(a.horas), 0)
                   const totalValor = totalHoras * rel.valorPorHora
                   const isFinalizado = rel.status === 'Finalizado'
                   return (
@@ -162,11 +217,16 @@ export default function DashboardPage() {
                             </h3>
                             <p className="mt-0.5 text-sm text-gray-500">{rel.responsavel || 'Sem responsável'}</p>
                           </div>
-                          <span className={`shrink-0 rounded-full px-3 py-1 text-xs font-semibold ${
-                            isFinalizado ? 'bg-green-100 text-green-700' : 'bg-yellow-100 text-yellow-700'
-                          }`}>
-                            {isFinalizado ? 'Finalizado' : 'Andamento'}
-                          </span>
+                          <div className="flex items-center gap-2">
+                            <span className="shrink-0 rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-medium text-blue-700">
+                              {NOME_EMPRESA[rel.empresa]}
+                            </span>
+                            <span className={`shrink-0 rounded-full px-3 py-1 text-xs font-semibold ${
+                              isFinalizado ? 'bg-green-100 text-green-700' : 'bg-yellow-100 text-yellow-700'
+                            }`}>
+                              {isFinalizado ? 'Finalizado' : 'Andamento'}
+                            </span>
+                          </div>
                         </div>
 
                         <div className="mt-4 flex items-center justify-between border-t border-gray-100 pt-3 text-sm text-gray-600">

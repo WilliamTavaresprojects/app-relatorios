@@ -6,13 +6,30 @@ import { useAuth } from '@/contexts/AuthContext'
 import AuthenticatedLayout from '@/components/AuthenticatedLayout'
 import Sidebar from '@/components/Sidebar'
 import { getRelatorio, salvarRelatorio, duplicarRelatorio, excluirRelatorio, getConfiguracoes } from '@/lib/db'
-import type { Relatorio, Atividade, Assinatura } from '@/lib/types'
+import type { Relatorio, Atividade, Assinatura, Empresa } from '@/lib/types'
+import { EMPRESAS, NOME_EMPRESA } from '@/lib/types'
+import { obterLogoUrl } from '@/lib/defaults'
 import { FiSave, FiEye, FiDownload, FiPrinter, FiCopy, FiTrash2, FiArrowUp, FiArrowDown, FiPlus, FiX } from 'react-icons/fi'
 
 const meses = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
 
 function generateId(): string {
   return crypto.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(36).slice(2)}`
+}
+
+function horasToDecimal(h: string): number {
+  if (!h) return 0
+  if (h.includes(':')) {
+    const [hh, mm] = h.split(':').map(Number)
+    return (hh || 0) + (mm || 0) / 60
+  }
+  return Number(h) || 0
+}
+
+function formatHorasTotal(total: number): string {
+  const h = Math.floor(total)
+  const m = Math.round((total - h) * 60)
+  return m > 0 ? `${h}h${m > 0 ? m.toString().padStart(2, '0') + 'min' : ''}` : `${h}h`
 }
 
 export default function EditorRelatorioPage({ params }: { params: Promise<{ id: string }> }) {
@@ -51,6 +68,7 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
     if (!relatorio) return
     setSalvando(true)
     await salvarRelatorio(relatorio.id, {
+      empresa: relatorio.empresa,
       responsavel: relatorio.responsavel,
       cnpj: relatorio.cnpj,
       mes: relatorio.mes,
@@ -60,6 +78,10 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
       status: relatorio.status,
       atividades: relatorio.atividades,
       assinaturas: relatorio.assinaturas,
+      tituloRelatorio: relatorio.tituloRelatorio,
+      logoUrl: relatorio.logoUrl,
+      legendaAssinatura2: relatorio.legendaAssinatura2,
+      legendaAssinatura3: relatorio.legendaAssinatura3,
     })
     setSalvando(false)
   }
@@ -68,7 +90,7 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
     updateRelatorio({
       atividades: [
         ...(relatorio?.atividades || []),
-        { id: generateId(), data: '', descricao: '', horas: 0 },
+        { id: generateId(), data: '', descricao: '', horas: '' },
       ],
     })
   }
@@ -147,21 +169,24 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
       const cw = pw - ml - mr
       let y = ml
 
-      const titulo = cfg?.tituloRelatorio || 'CRONOGRAMA DE ATIVIDADES'
+      const titulo = r.tituloRelatorio || cfg?.tituloRelatorio || 'CRONOGRAMA DE ATIVIDADES'
       const mesAbr = meses[r.mes - 1].toUpperCase()
+      const logoEmpresa = r.logoUrl || obterLogoUrl(cfg, r.empresa)
 
-      if (cfg?.logoUrl) {
-        try { pdf.addImage(cfg.logoUrl, 'PNG', ml, y - 2, 30, 30) } catch {}
+      if (logoEmpresa) {
+        try { pdf.addImage(logoEmpresa, 'PNG', ml, y - 2, 30, 30) } catch {}
       }
       pdf.setFont('Times', 'Bold')
       pdf.setFontSize(11)
       pdf.text(titulo, pw / 2, y + 4, { align: 'center' })
       pdf.setFontSize(9)
-      pdf.text(r.responsavel || '', pw / 2, y + 10, { align: 'center' })
-      pdf.text(`Nº do Empenho: ${r.numeroEmpenho || ''}`, pw / 2, y + 16, { align: 'center' })
-      pdf.text(`CNPJ: ${r.cnpj || ''}`, pw / 2, y + 22, { align: 'center' })
-      pdf.text(`${mesAbr} - ${r.ano}`, pw / 2, y + 28, { align: 'center' })
-      y += 34
+      let ly = y + 8
+      pdf.text(NOME_EMPRESA[r.empresa], pw / 2, ly, { align: 'center' }); ly += 6
+      pdf.text(r.responsavel || '', pw / 2, ly, { align: 'center' }); ly += 6
+      if (r.numeroEmpenho) { pdf.text(`Nº do Empenho: ${r.numeroEmpenho}`, pw / 2, ly, { align: 'center' }); ly += 6 }
+      pdf.text(`CNPJ: ${r.cnpj || ''}`, pw / 2, ly, { align: 'center' }); ly += 6
+      pdf.text(`${mesAbr} - ${r.ano}`, pw / 2, ly, { align: 'center' })
+      y = ly + 6
 
       const colDataW = 24
       const colHorasW = 16
@@ -210,7 +235,7 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
       }
 
       tableHdr()
-      for (const a of r.atividades) drawRow(fmtDate(a.data), a.descricao.toUpperCase(), String(a.horas))
+      for (const a of r.atividades) drawRow(fmtDate(a.data), a.descricao.toUpperCase(), a.horas)
       const vazias = Math.max(15 - r.atividades.length, 0)
       for (let i = 0; i < vazias; i++) drawRow('', '', '')
 
@@ -218,7 +243,7 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
       const tL = ml
       const tDW = tCW * 0.55
       const tVW = tCW * 0.45
-      const totalHoras = r.atividades.reduce((s, a) => s + a.horas, 0)
+      const totalHoras = r.atividades.reduce((s, a) => s + horasToDecimal(a.horas), 0)
       const totalValor = totalHoras * r.valorPorHora
       const totals = [
         ['Total de horas', `${totalHoras} horas`],
@@ -255,7 +280,9 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
         y += 7
         pdf.setFont('Times', 'Roman')
         pdf.setFontSize(9)
-        const fb = ['CNPJ', 'Coordenador Responsável', 'Secretário']
+        const leg2 = r.legendaAssinatura2 || cfg?.legendaAssinatura2 || 'Coordenador Responsável'
+        const leg3 = r.legendaAssinatura3 || cfg?.legendaAssinatura3 || 'Secretário'
+        const fb = ['CNPJ', leg2, leg3]
         pdf.text(ass.cargo || fb[i] || '', pw / 2, y, { align: 'center' })
         y += 4
         pdf.setFontSize(8)
@@ -284,7 +311,7 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
 
   if (!relatorio) return null
 
-  const totalHoras = relatorio.atividades.reduce((s, a) => s + a.horas, 0)
+  const totalHoras = relatorio.atividades.reduce((s, a) => s + horasToDecimal(a.horas), 0)
   const totalValor = totalHoras * relatorio.valorPorHora
 
   return (
@@ -326,6 +353,12 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
                 <h2 className="mb-4 text-lg font-semibold">Dados do Relatório</h2>
                 <div className="grid gap-4 sm:grid-cols-3">
                   <div>
+                    <label className="mb-1 block text-sm font-medium">Empresa</label>
+                    <select value={relatorio.empresa} onChange={(e) => updateRelatorio({ empresa: e.target.value as Empresa })} className="w-full rounded-lg border p-2.5 text-sm outline-none focus:border-blue-500">
+                      {EMPRESAS.map((emp) => <option key={emp} value={emp}>{NOME_EMPRESA[emp]}</option>)}
+                    </select>
+                  </div>
+                  <div>
                     <label className="mb-1 block text-sm font-medium">Responsável</label>
                     <input value={relatorio.responsavel} onChange={(e) => updateRelatorio({ responsavel: e.target.value })} className="w-full rounded-lg border p-2.5 text-sm outline-none focus:border-blue-500" />
                   </div>
@@ -366,6 +399,28 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
               </section>
 
               <section className="rounded-xl bg-white p-6 shadow">
+                <h2 className="mb-4 text-lg font-semibold">Personalização</h2>
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-sm font-medium">Título do Relatório</label>
+                    <input value={relatorio.tituloRelatorio || ''} onChange={(e) => updateRelatorio({ tituloRelatorio: e.target.value })} placeholder={config?.tituloRelatorio || 'CRONOGRAMA DE ATIVIDADES'} className="w-full rounded-lg border p-2.5 text-sm outline-none focus:border-blue-500" />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-sm font-medium">URL da Logo</label>
+                    <input value={relatorio.logoUrl || ''} onChange={(e) => updateRelatorio({ logoUrl: e.target.value })} placeholder="https://..." className="w-full rounded-lg border p-2.5 text-sm outline-none focus:border-blue-500" />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-sm font-medium">Legenda Assinatura 2</label>
+                    <input value={relatorio.legendaAssinatura2 || ''} onChange={(e) => updateRelatorio({ legendaAssinatura2: e.target.value })} placeholder={config?.legendaAssinatura2 || 'Assinatura do Responsável'} className="w-full rounded-lg border p-2.5 text-sm outline-none focus:border-blue-500" />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-sm font-medium">Legenda Assinatura 3</label>
+                    <input value={relatorio.legendaAssinatura3 || ''} onChange={(e) => updateRelatorio({ legendaAssinatura3: e.target.value })} placeholder={config?.legendaAssinatura3 || 'Assinatura do Coordenador'} className="w-full rounded-lg border p-2.5 text-sm outline-none focus:border-blue-500" />
+                  </div>
+                </div>
+              </section>
+
+              <section className="rounded-xl bg-white p-6 shadow">
                 <div className="mb-4 flex items-center justify-between">
                   <h2 className="text-lg font-semibold">Atividades</h2>
                   <button onClick={addAtividade} className="flex items-center gap-1 rounded-lg bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
@@ -392,7 +447,7 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
                             <input value={atv.descricao} onChange={(e) => updateAtividade(atv.id, { descricao: e.target.value })} className="w-full rounded border p-1.5 text-sm outline-none focus:border-blue-500" />
                           </td>
                           <td className="py-2 pr-4">
-                            <input type="number" step="0.5" value={atv.horas} onChange={(e) => updateAtividade(atv.id, { horas: Number(e.target.value) })} className="w-20 rounded border p-1.5 text-sm outline-none focus:border-blue-500" />
+                            <input type="time" value={atv.horas} onChange={(e) => updateAtividade(atv.id, { horas: e.target.value })} className="w-24 rounded border p-1.5 text-sm outline-none focus:border-blue-500" />
                           </td>
                           <td className="py-2">
                             <button onClick={() => removeAtividade(atv.id)} className="rounded p-1.5 text-red-500 hover:bg-red-50">
@@ -447,10 +502,11 @@ export default function EditorRelatorioPage({ params }: { params: Promise<{ id: 
 }
 
 function DocumentoPreview({ relatorio, config, previewRef }: { relatorio: Relatorio; config: any; previewRef: React.RefObject<HTMLDivElement | null> }) {
-  const totalHoras = relatorio.atividades.reduce((s, a) => s + a.horas, 0)
+  const totalHoras = relatorio.atividades.reduce((s, a) => s + horasToDecimal(a.horas), 0)
   const totalValor = totalHoras * relatorio.valorPorHora
   const meses = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
-  const titulo = config?.tituloRelatorio || 'CRONOGRAMA DE ATIVIDADES'
+  const titulo = relatorio.tituloRelatorio || config?.tituloRelatorio || 'CRONOGRAMA DE ATIVIDADES'
+  const logoUrl = relatorio.logoUrl || obterLogoUrl(config, relatorio.empresa)
 
   function formatDate(dateStr: string) {
     if (!dateStr) return ''
@@ -464,15 +520,16 @@ function DocumentoPreview({ relatorio, config, previewRef }: { relatorio: Relato
   return (
     <div ref={previewRef} className="mx-auto max-w-[210mm] rounded-xl bg-white p-10 shadow" style={{ fontFamily: 'Times New Roman, serif' }}>
       <div className="mb-6 flex items-center gap-4">
-        {config?.logoUrl && (
+        {logoUrl && (
           <div className="shrink-0">
-            <img src={config.logoUrl} alt="Logo" className="max-h-36 object-contain" />
+            <img src={logoUrl} alt="Logo" className="max-h-36 object-contain" />
           </div>
         )}
         <div className="flex-1 text-center">
           <h1 className="text-base font-bold uppercase">{titulo}</h1>
+      <p className="text-sm font-bold">{NOME_EMPRESA[relatorio.empresa]}</p>
       <p className="mt-1 text-sm font-bold">{relatorio.responsavel || ' '}</p>
-      <p className="text-sm font-bold">Nº do Empenho: {relatorio.numeroEmpenho || ' '}</p>
+      {relatorio.numeroEmpenho && <p className="text-sm font-bold">Nº do Empenho: {relatorio.numeroEmpenho}</p>}
       <p className="text-sm font-bold">CNPJ: {relatorio.cnpj || ' '}</p>
       <p className="text-sm font-bold">{mesAbrev} - {relatorio.ano}</p>
         </div>
@@ -525,7 +582,7 @@ function DocumentoPreview({ relatorio, config, previewRef }: { relatorio: Relato
         {relatorio.assinaturas.slice(0, 3).map((ass, idx) => (
           <div key={ass.id} className="text-center">
             <div className="mx-auto w-1/2 border-b border-black pb-8" />
-            <p className="text-sm">{ass.cargo || (idx === 0 ? 'CNPJ' : idx === 1 ? 'Coordenador Responsável' : 'Secretário')}</p>
+            <p className="text-sm">{ass.cargo || (idx === 0 ? 'CNPJ' : idx === 1 ? (relatorio.legendaAssinatura2 || config?.legendaAssinatura2 || 'Coordenador Responsável') : (relatorio.legendaAssinatura3 || config?.legendaAssinatura3 || 'Secretário'))}</p>
             <p className="text-xs text-gray-700">{ass.nome}</p>
           </div>
         ))}
