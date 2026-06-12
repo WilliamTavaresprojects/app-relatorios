@@ -13,9 +13,10 @@ import { FiPlus, FiTrash2, FiCopy, FiFileText, FiClock, FiCheckCircle, FiDollarS
 
 const meses = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
 
-function horasToDecimal(h: string): number {
-  if (!h) return 0
-  if (h.includes(':')) {
+function horasToDecimal(h: any): number {
+  if (!h && h !== 0) return 0
+  if (typeof h === 'number') return h
+  if (typeof h === 'string' && h.includes(':')) {
     const [hh, mm] = h.split(':').map(Number)
     return (hh || 0) + (mm || 0) / 60
   }
